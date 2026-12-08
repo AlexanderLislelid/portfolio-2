@@ -1,3 +1,16 @@
 export default function Home() {
-  return <div></div>;
+  return (
+    <div>
+      <h1 className="text-[clamp(44px,15vw,88px)] font-bold uppercase leading-[0.9]">
+        alexander
+        <span className="text-primary block">lislelid</span>
+      </h1>
+      <p className="mt-6 sm:max-w-125 text-muted">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+        veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+        commodo consequat.
+      </p>
+    </div>
+  );
 }
