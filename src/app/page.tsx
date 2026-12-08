@@ -1,6 +1,6 @@
 export default function Home() {
   return (
-    <div>
+    <div className="bg-grid">
       <h1 className="text-[clamp(44px,15vw,88px)] font-bold uppercase leading-[0.9]">
         alexander
         <span className="text-primary block">lislelid</span>

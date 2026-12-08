@@ -35,3 +35,10 @@ h6 {
   color: var(--color-text);
   font-family: var(--font-heading), system-ui, sans-serif;
 }
+
+@utility bg-grid {
+  background-image:
+    linear-gradient(to right, --alpha(var(--color-border) / 35%) 1px, transparent 1px),
+    linear-gradient(to bottom, --alpha(var(--color-border) / 35%) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
