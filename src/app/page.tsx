@@ -1,7 +1,11 @@
 export default function Home() {
   return (
     <div className="bg-grid sm:px-12 px-4">
-      <h1 className="text-[clamp(44px,15vw,88px)] font-bold uppercase leading-[0.9]">
+      <p
+        aria-hidden="true"
+        className="font-mono text-sm text-secondary py-8"
+      >{`> System.boot("portfolio")_`}</p>
+      <h1 className="text-[clamp(44px,15vw,88px)] font-bold uppercase leading-[0.9] text">
         alexander
         <span className="text-primary block">lislelid</span>
       </h1>
