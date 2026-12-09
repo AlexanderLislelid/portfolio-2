@@ -1,7 +1,7 @@
 type ProjectCardProps = {
   imgSrc: string;
   imgAlt: string;
-  header: string;
+  tag: string;
   title: string;
   description: string;
   link: string;
@@ -9,7 +9,7 @@ type ProjectCardProps = {
 export default function ProjectCard({
   imgSrc,
   imgAlt,
-  header,
+  tag,
   title,
   description,
   link,
