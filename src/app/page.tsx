@@ -1,3 +1,5 @@
+import PrimaryBtn from "@/components/buttons/PrimaryBtn";
+
 export default function Home() {
   return (
     <div className="bg-grid sm:px-12 px-4">
@@ -15,6 +17,7 @@ export default function Home() {
         veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
         commodo consequat.
       </p>
+      <PrimaryBtn href="/contact">Contact Me</PrimaryBtn>
     </div>
   );
 }
