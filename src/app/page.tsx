@@ -1,4 +1,5 @@
 import PrimaryBtn from "@/components/buttons/PrimaryBtn";
+import SecondaryBtn from "@/components/buttons/SecondaryBtn";
 
 export default function Home() {
   return (
@@ -17,7 +18,12 @@ export default function Home() {
         veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
         commodo consequat.
       </p>
-      <PrimaryBtn href="/contact">Contact Me</PrimaryBtn>
+      <div className="flex gap-4 py-6">
+        <PrimaryBtn href="/contact">Contact Me</PrimaryBtn>
+        <SecondaryBtn href="https://github.com/AlexanderLislelid" newTab={true}>
+          GitHub
+        </SecondaryBtn>
+      </div>
     </div>
   );
 }
