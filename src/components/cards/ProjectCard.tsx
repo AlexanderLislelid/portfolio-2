@@ -1,4 +1,6 @@
-type ProjectCardProps = {
+import Link from "next/link";
+
+export type ProjectCardProps = {
   imgSrc: string;
   imgAlt: string;
   tag: string;
@@ -14,5 +16,15 @@ export default function ProjectCard({
   description,
   link,
 }: ProjectCardProps) {
-  return <article></article>;
+  return (
+    <article>
+      <img src={imgSrc} alt={imgAlt} />
+      <div>
+        <p>{tag}</p>
+        <h3>{title}</h3>
+        <p>{description}</p>
+        <Link href={link}></Link>
+      </div>
+    </article>
+  );
 }
