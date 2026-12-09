@@ -1,28 +1,35 @@
 import PrimaryBtn from "@/components/buttons/PrimaryBtn";
 import SecondaryBtn from "@/components/buttons/SecondaryBtn";
+import ContentTitle from "@/components/layout/ContentTitle";
 
 export default function Home() {
   return (
     <div className="bg-grid sm:px-12 px-4">
-      <p
-        aria-hidden="true"
-        className="font-mono text-sm text-secondary py-8"
-      >{`> System.boot("portfolio")_`}</p>
-      <h1 className="text-[clamp(44px,15vw,88px)] font-bold uppercase leading-[0.9] text">
-        alexander
-        <span className="text-primary block">lislelid</span>
-      </h1>
-      <p className="mt-6 sm:max-w-125 text-muted">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
-        tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
-        veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
-        commodo consequat.
-      </p>
-      <div className="flex gap-4 py-6">
-        <PrimaryBtn href="/contact">Contact Me</PrimaryBtn>
-        <SecondaryBtn href="https://github.com/AlexanderLislelid" newTab={true}>
-          GitHub
-        </SecondaryBtn>
+      <div className="max-w-300 mx-auto">
+        <p
+          aria-hidden="true"
+          className="font-mono text-sm text-secondary py-8"
+        >{`> System.boot("portfolio")_`}</p>
+        <h1 className="text-[clamp(44px,15vw,88px)] font-bold uppercase leading-[0.9] text">
+          alexander
+          <span className="text-primary block">lislelid</span>
+        </h1>
+        <p className="mt-6 sm:max-w-125 text-muted">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
+          minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+          aliquip ex ea commodo consequat.
+        </p>
+        <div className="flex gap-4 py-6 mb-22">
+          <PrimaryBtn href="/contact">Contact Me</PrimaryBtn>
+          <SecondaryBtn
+            href="https://github.com/AlexanderLislelid"
+            newTab={true}
+          >
+            GitHub
+          </SecondaryBtn>
+        </div>
+        <ContentTitle number={1} title="Projects" />
       </div>
     </div>
   );
