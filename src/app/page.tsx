@@ -1,6 +1,8 @@
 import PrimaryBtn from "@/components/buttons/PrimaryBtn";
 import SecondaryBtn from "@/components/buttons/SecondaryBtn";
 import ContentTitle from "@/components/layout/ContentTitle";
+import ProjectCard from "@/components/cards/ProjectCard";
+import { projects } from "@/data/projects";
 
 export default function Home() {
   return (
@@ -30,6 +32,11 @@ export default function Home() {
           </SecondaryBtn>
         </div>
         <ContentTitle number={1} title="Projects" />
+        <div className="mt-6">
+          {projects.map((project) => (
+            <ProjectCard key={project.id} {...project} />
+          ))}
+        </div>
       </div>
     </div>
   );
