@@ -5,7 +5,7 @@ export default function BreadCrumb({ pathname }: { pathname: string }) {
   return (
     <Link
       href={pathname}
-      className="flex items-center gap-2 group text-primary text-sm font-mono px-6 py-8"
+      className="flex items-center gap-2 group text-primary text-sm font-mono py-8"
     >
       <MoveLeft
         size={14}
