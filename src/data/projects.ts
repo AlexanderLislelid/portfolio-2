@@ -16,7 +16,7 @@ export const projects: Project[] = [
   },
   {
     id: 2,
-    imgSrc: "/placeholder.png",
+    imgSrc: "/screenshots/online-store-screenshot.png",
     imgAlt: "screenshot of online-store app",
     tag: "Tailwind CSS / React / NextJs ",
     title: "JavaScript Frameworks",
