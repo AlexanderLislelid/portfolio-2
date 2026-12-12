@@ -7,11 +7,11 @@ export type Project = ProjectCardProps & {
 export const projects: Project[] = [
   {
     id: 1,
-    imgSrc: "/placeholder.png",
+    imgSrc: "/screenshots/social-media-app-screenshot.png",
     imgAlt: "screenshot of the site",
     tag: "Tailwind CSS",
     title: "CSS Frameworks",
-    description: "A social media app built as a course assignment at Noroff",
+    description: "A social media app built as a course assignment at Noroff.",
     link: "/css-frameworks",
   },
   {
@@ -21,17 +21,16 @@ export const projects: Project[] = [
     tag: "Tailwind CSS / React / NextJs ",
     title: "JavaScript Frameworks",
     description:
-      "Next-Aisle is an online store built with Next.js where users can browse products, view product details and reviews, manage a shopping cart, and check out.",
+      "An online store built with Next.js as a course assignment at Noroff.",
     link: "/javacript-frameworks",
   },
   {
     id: 3,
-    imgSrc: "/placeholder.png",
+    imgSrc: "/screenshots/auction-house-screenshot.png",
     imgAlt: "screenshot of the site",
     tag: "Vanilla Javascript / Tailwind CSS",
     title: "Semester Project 2",
-    description:
-      "An online auction house where users can list items for bidding and place bids on listings.",
+    description: "An online auction built as a course assignment at Noroff.",
     link: "/semester-project-2",
   },
 ];
