@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { projects } from "@/data/projects";
+import BreadCrumb from "@/components/navigation/BreadCrumb";
 
 export default async function SingleProjectPage({
   params,
@@ -13,6 +14,7 @@ export default async function SingleProjectPage({
 
   return (
     <div>
+      <BreadCrumb pathname={`/`} />
       <h1>{project.title}</h1>
     </div>
   );
