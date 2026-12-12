@@ -7,7 +7,7 @@ export type ProjectCardProps = {
   tag: string;
   title: string;
   description: string;
-  link: string;
+  slug: string;
 };
 export default function ProjectCard({
   imgSrc,
@@ -15,10 +15,10 @@ export default function ProjectCard({
   tag,
   title,
   description,
-  link,
+  slug,
 }: ProjectCardProps) {
   return (
-    <Link href={link} className="group flex">
+    <Link href={`/projects/${slug}`} className="group flex">
       <article className="flex flex-1 flex-col border border-border group-hover:border-primary">
         <img
           src={imgSrc}
@@ -26,7 +26,9 @@ export default function ProjectCard({
           className="aspect-video w-full object-cover"
         />
         <div className="flex flex-1 flex-col p-4  bg-surface gap-2">
-          <p className="text-[12px] font-mono text-secondary">// {tag}</p>
+          <p className="text-[12px] font-mono text-secondary">
+            {"//"} {tag}
+          </p>
           <h3 className="text-2xl font-bold">{title}</h3>
           <p>{description}</p>
           <span className="mt-auto flex items-center gap-1 pt-4 text-sm text-primary font-mono">
