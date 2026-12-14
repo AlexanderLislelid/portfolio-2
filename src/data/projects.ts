@@ -3,6 +3,7 @@ import type { ProjectCardProps } from "@/components/cards/ProjectCard";
 export type Project = ProjectCardProps & {
   id: number;
   tag?: string[];
+  images: { src: string; alt: string }[];
   liveUrl?: string;
   githubUrl?: string;
 };
@@ -10,8 +11,13 @@ export type Project = ProjectCardProps & {
 export const projects: Project[] = [
   {
     id: 1,
-    imgSrc: "/screenshots/social-media-app-screenshot.png",
-    imgAlt: "screenshot of the social-media app",
+    thumbnailSrc: "/screenshots/social-media-app-screenshot.png",
+    thumbnailAlt: "screenshot of the social-media app",
+    images: [
+      { src: "placeholder", alt: "placeholder" },
+      { src: "placeholder", alt: "placeholder" },
+      { src: "placeholder", alt: "placeholder" },
+    ],
     projectName: "Yap - Social media app",
     title: "CSS Frameworks",
     tag: ["Tailwind", "JavaScript"],
@@ -20,8 +26,13 @@ export const projects: Project[] = [
   },
   {
     id: 2,
-    imgSrc: "/screenshots/online-store-screenshot.png",
-    imgAlt: "screenshot of online-store app",
+    thumbnailSrc: "/screenshots/online-store-screenshot.png",
+    thumbnailAlt: "screenshot of online-store app",
+    images: [
+      { src: "placeholder", alt: "placeholder" },
+      { src: "placeholder", alt: "placeholder" },
+      { src: "placeholder", alt: "placeholder" },
+    ],
     projectName: "NextAisle - Online store",
     title: "JavaScript Frameworks",
     tag: ["Tailwind", "TypeScript", "React"],
@@ -31,8 +42,13 @@ export const projects: Project[] = [
   },
   {
     id: 3,
-    imgSrc: "/screenshots/auction-house-screenshot.png",
-    imgAlt: "screenshot of the auction house app",
+    thumbnailSrc: "/screenshots/auction-house-screenshot.png",
+    thumbnailAlt: "screenshot of the auction house app",
+    images: [
+      { src: "placeholder", alt: "placeholder" },
+      { src: "placeholder", alt: "placeholder" },
+      { src: "placeholder", alt: "placeholder" },
+    ],
     projectName: "Gavel - Auction house",
     title: "Semester Project 2",
     tag: ["Tailwind", "JavaScript"],

@@ -1,18 +1,19 @@
 import { ArrowRight } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import ProjectName from "../text/ProjectName";
 
 export type ProjectCardProps = {
-  imgSrc: string;
-  imgAlt: string;
+  thumbnailSrc: string;
+  thumbnailAlt: string;
   projectName: string;
   title: string;
   description: string;
   slug: string;
 };
 export default function ProjectCard({
-  imgSrc,
-  imgAlt,
+  thumbnailSrc,
+  thumbnailAlt,
   projectName,
   title,
   description,
@@ -21,9 +22,13 @@ export default function ProjectCard({
   return (
     <Link href={`/projects/${slug}`} className="group flex">
       <article className="flex flex-1 flex-col border border-border group-hover:border-primary">
-        <img
-          src={imgSrc}
-          alt={imgAlt}
+        <Image
+          src={thumbnailSrc}
+          alt={thumbnailAlt}
+          width={1280}
+          height={720}
+          sizes="(min-width: 1024px) 384px, (min-width: 640px) 50vw, 100vw"
+          quality={90}
           className="aspect-video w-full object-cover"
         />
         <div className="flex flex-1 flex-col p-4  bg-surface gap-2">
