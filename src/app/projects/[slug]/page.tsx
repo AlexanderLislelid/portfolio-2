@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { projects } from "@/data/projects";
 import BreadCrumb from "@/components/navigation/BreadCrumb";
-import Tag from "@/components/Tag";
+import ProjectName from "@/components/ProjectName";
 
 export function generateStaticParams() {
   return projects.map(({ slug }) => ({ slug }));
@@ -20,7 +20,7 @@ export default async function SingleProjectPage({
   return (
     <div className="px-4 sm:px-6">
       <BreadCrumb pathname={`/`} />
-      <Tag tag={project.tag} />
+      <ProjectName projectName={project.projectName} />
       <h1>{project.title}</h1>
     </div>
   );

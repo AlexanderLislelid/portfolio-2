@@ -1,11 +1,11 @@
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
-import Tag from "../Tag";
+import ProjectName from "../ProjectName";
 
 export type ProjectCardProps = {
   imgSrc: string;
   imgAlt: string;
-  tag: string;
+  projectName: string;
   title: string;
   description: string;
   slug: string;
@@ -13,7 +13,7 @@ export type ProjectCardProps = {
 export default function ProjectCard({
   imgSrc,
   imgAlt,
-  tag,
+  projectName,
   title,
   description,
   slug,
@@ -27,7 +27,7 @@ export default function ProjectCard({
           className="aspect-video w-full object-cover"
         />
         <div className="flex flex-1 flex-col p-4  bg-surface gap-2">
-          <Tag tag={tag} />
+          <ProjectName projectName={projectName} />
           <h3 className="text-2xl font-bold">{title}</h3>
           <p>{description}</p>
           <span className="mt-auto flex items-center gap-1 pt-4 text-sm text-primary font-mono">

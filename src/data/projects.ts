@@ -2,6 +2,7 @@ import type { ProjectCardProps } from "@/components/cards/ProjectCard";
 
 export type Project = ProjectCardProps & {
   id: number;
+  tag?: string[];
 };
 
 export const projects: Project[] = [
@@ -9,7 +10,7 @@ export const projects: Project[] = [
     id: 1,
     imgSrc: "/screenshots/social-media-app-screenshot.png",
     imgAlt: "screenshot of the social-media app",
-    tag: "Tailwind CSS",
+    projectName: "Yap - Social media app",
     title: "CSS Frameworks",
     description: "A social media app built as a course assignment at Noroff.",
     slug: "css-frameworks",
@@ -18,7 +19,7 @@ export const projects: Project[] = [
     id: 2,
     imgSrc: "/screenshots/online-store-screenshot.png",
     imgAlt: "screenshot of online-store app",
-    tag: "Tailwind CSS / React / NextJs ",
+    projectName: "NextAisle - Online store",
     title: "JavaScript Frameworks",
     description:
       "An online store built with Next.js as a course assignment at Noroff.",
@@ -28,7 +29,7 @@ export const projects: Project[] = [
     id: 3,
     imgSrc: "/screenshots/auction-house-screenshot.png",
     imgAlt: "screenshot of the auction house app",
-    tag: "Vanilla Javascript / Tailwind CSS",
+    projectName: "Gavel - Auction house",
     title: "Semester Project 2",
     description: "An online auction built as a course assignment at Noroff.",
     slug: "semester-project-2",
