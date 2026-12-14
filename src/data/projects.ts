@@ -3,6 +3,8 @@ import type { ProjectCardProps } from "@/components/cards/ProjectCard";
 export type Project = ProjectCardProps & {
   id: number;
   tag?: string[];
+  liveUrl?: string;
+  githubUrl?: string;
 };
 
 export const projects: Project[] = [

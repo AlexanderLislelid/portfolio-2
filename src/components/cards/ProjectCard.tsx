@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
-import ProjectName from "../ProjectName";
+import ProjectName from "../text/ProjectName";
 
 export type ProjectCardProps = {
   imgSrc: string;
