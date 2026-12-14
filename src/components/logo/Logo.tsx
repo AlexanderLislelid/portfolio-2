@@ -5,7 +5,7 @@ export default function Logo() {
       href="/"
       className="font-bold font-heading text-text uppercase text-2xl"
     >
-      al<span className="text-primary">//</span>lislelid
+      al<span className="text-primary">{"//"}</span>lislelid
     </Link>
   );
 }
