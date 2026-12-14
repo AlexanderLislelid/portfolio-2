@@ -1,6 +1,7 @@
 import CareerLog from "@/components/layout/CareerLog";
 import ContentTitle from "@/components/layout/ContentTitle";
 import Image from "next/image";
+import { languages, frameworks, tools } from "@/data/techStack";
 
 export default function AboutPage() {
   return (
@@ -60,6 +61,42 @@ export default function AboutPage() {
         organization="Hydro Aluminium"
         description="Trade certificate in automation. PLC programming, fault-finding and maintenance. My first code ran on machines, not in browsers."
       />
+      <div className="my-12">
+        <ContentTitle number={2} title="Tech stack" size="sm" />
+        <div className="font-mono text-sm flex flex-col my-10 gap-6">
+          <div className="gap-2 flex flex-col">
+            <p className="text-primary">Languages</p>
+            <ul className="flex flex-wrap gap-2">
+              {languages.map((language) => (
+                <li key={language} className="px-2 py-1 border border-border">
+                  {language}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="gap-2 flex flex-col">
+            <p className="text-primary">Frameworks</p>
+            <ul className="flex flex-wrap gap-2">
+              {frameworks.map((framework) => (
+                <li key={framework} className="px-2 py-1 border border-border">
+                  {framework}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="gap-2 flex flex-col">
+            <p className="text-primary">Tools</p>
+            <ul className="flex flex-wrap gap-2">
+              {tools.map((tool) => (
+                <li key={tool} className="px-2 py-1 border border-border">
+                  {tool}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+        <ContentTitle number={3} title="Open to work" size="sm" />
+      </div>
     </div>
   );
 }
