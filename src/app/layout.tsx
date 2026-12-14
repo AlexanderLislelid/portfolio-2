@@ -26,7 +26,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Alexander Lislelid - Portfolio",
   description:
-    "Frontend development student based in Norway. See my projects and get in touch.",
+    "Front-end developer based in Norway. See my projects and get in touch.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
