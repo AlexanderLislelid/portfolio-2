@@ -11,7 +11,7 @@ export type Project = ProjectCardProps & {
 export const projects: Project[] = [
   {
     id: 1,
-    thumbnailSrc: "/screenshots/social-media-app-screenshot.png",
+    thumbnailSrc: "/screenshots/thumbnails/social-media-app-screenshot.png",
     thumbnailAlt: "screenshot of the social-media app",
     images: [
       { src: "placeholder", alt: "placeholder" },
@@ -26,7 +26,7 @@ export const projects: Project[] = [
   },
   {
     id: 2,
-    thumbnailSrc: "/screenshots/online-store-screenshot.png",
+    thumbnailSrc: "/screenshots/thumbnails/online-store-screenshot.png",
     thumbnailAlt: "screenshot of online-store app",
     images: [
       { src: "placeholder", alt: "placeholder" },
@@ -42,7 +42,7 @@ export const projects: Project[] = [
   },
   {
     id: 3,
-    thumbnailSrc: "/screenshots/auction-house-screenshot.png",
+    thumbnailSrc: "/screenshots/thumbnails/auction-house-screenshot.png",
     thumbnailAlt: "screenshot of the auction house app",
     images: [
       { src: "placeholder", alt: "placeholder" },
