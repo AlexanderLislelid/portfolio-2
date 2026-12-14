@@ -1,3 +1,5 @@
+import CareerLog from "@/components/layout/CareerLog";
+import ContentTitle from "@/components/layout/ContentTitle";
 import Image from "next/image";
 
 export default function AboutPage() {
@@ -39,6 +41,25 @@ export default function AboutPage() {
           </div>
         </div>
       </div>
+      <ContentTitle number={1} title="Career log" size="sm" />
+      <CareerLog
+        period="2024 -> Now"
+        title="Front-end developer"
+        organization="Noroff Fagskole"
+        description="Building responsive, accessible sites with JavaScript, TypeScript, React and Tailwind."
+      />
+      <CareerLog
+        period="2011 -> 2024"
+        title="Operator & assistant team leader"
+        organization="NorSun"
+        description="Mainly quality control: checking product against spec, catching deviations early and reporting them. Some years as assistant team leader on my shift."
+      />
+      <CareerLog
+        period="Apprenticeship"
+        title="Automation technician"
+        organization="Hydro Aluminium"
+        description="Trade certificate in automation. PLC programming, fault-finding and maintenance. My first code ran on machines, not in browsers."
+      />
     </div>
   );
 }
