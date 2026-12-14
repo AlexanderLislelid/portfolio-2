@@ -28,7 +28,7 @@ export default async function SingleProjectPage({
     <div className="px-4 sm:px-6 max-w-300 mx-auto">
       <BreadCrumb pathname={`/`} />
       <ProjectName projectName={project.projectName} />
-      <h1 className="text-[clamp(36px,12vw,60px)] font-bold uppercase leading-[0.9] my-4">
+      <h1 className="text-[clamp(36px,12vw,60px)] font-bold uppercase leading-[0.9] mb-4 ">
         {project.title}
       </h1>
       <div className="font-mono text-sm flex items-baseline gap-4 flex-wrap">
