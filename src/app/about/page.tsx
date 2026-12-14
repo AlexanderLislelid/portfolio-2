@@ -2,6 +2,8 @@ import CareerLog from "@/components/layout/CareerLog";
 import ContentTitle from "@/components/layout/ContentTitle";
 import Image from "next/image";
 import { languages, frameworks, tools } from "@/data/techStack";
+import PrimaryBtn from "@/components/buttons/PrimaryBtn";
+import AvailabilityStatus from "@/components/text/AvailabilityStatus";
 
 export default function AboutPage() {
   return (
@@ -96,6 +98,10 @@ export default function AboutPage() {
           </div>
         </div>
         <ContentTitle number={3} title="Open to work" size="sm" />
+        <div className="my-10">
+          <AvailabilityStatus />
+        </div>
+        <PrimaryBtn href="/contact">Get in touch</PrimaryBtn>
       </div>
     </div>
   );
