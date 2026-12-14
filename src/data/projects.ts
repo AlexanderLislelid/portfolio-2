@@ -2,10 +2,10 @@ import type { ProjectCardProps } from "@/components/cards/ProjectCard";
 
 export type Project = ProjectCardProps & {
   id: number;
-  tag?: string[];
+  tag: string[];
   images: { src: string; alt: string }[];
-  liveUrl?: string;
-  githubUrl?: string;
+  liveUrl: string;
+  githubUrl: string;
 };
 
 export const projects: Project[] = [
@@ -24,6 +24,9 @@ export const projects: Project[] = [
     tag: ["Tailwind", "JavaScript"],
     description: "A social media app built as a course assignment at Noroff.",
     slug: "css-frameworks",
+    liveUrl: "https://alexanderlislelid.github.io/CSS-Frameworks-CA/",
+    githubUrl:
+      "https://github.com/AlexanderLislelid/CSS-Frameworks-CA/tree/css-frameworks",
   },
   {
     id: 2,
@@ -41,6 +44,8 @@ export const projects: Project[] = [
     description:
       "An online store built with Next.js as a course assignment at Noroff.",
     slug: "javascript-frameworks",
+    liveUrl: "https://jsf-ca.vercel.app/",
+    githubUrl: "https://github.com/AlexanderLislelid/jsf-ca",
   },
   {
     id: 3,
@@ -57,5 +62,7 @@ export const projects: Project[] = [
     tag: ["Tailwind", "JavaScript"],
     description: "An online auction built as a course assignment at Noroff.",
     slug: "semester-project-2",
+    liveUrl: "https://alexanderlislelid.github.io/semester-project-2/",
+    githubUrl: "https://github.com/AlexanderLislelid/semester-project-2",
   },
 ];
