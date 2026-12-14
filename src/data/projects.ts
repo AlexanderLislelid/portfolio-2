@@ -14,9 +14,10 @@ export const projects: Project[] = [
     thumbnailSrc: "/screenshots/thumbnails/social-media-app-screenshot.png",
     thumbnailAlt: "screenshot of the social-media app",
     images: [
-      { src: "placeholder", alt: "placeholder" },
-      { src: "placeholder", alt: "placeholder" },
-      { src: "placeholder", alt: "placeholder" },
+      {
+        src: "/screenshots/yap/yap-1.png",
+        alt: "Yap profile page with bio, follower stats and latest posts",
+      },
     ],
     projectName: "Yap - Social media app",
     title: "CSS Frameworks",
@@ -29,9 +30,10 @@ export const projects: Project[] = [
     thumbnailSrc: "/screenshots/thumbnails/online-store-screenshot.png",
     thumbnailAlt: "screenshot of online-store app",
     images: [
-      { src: "placeholder", alt: "placeholder" },
-      { src: "placeholder", alt: "placeholder" },
-      { src: "placeholder", alt: "placeholder" },
+      {
+        src: "/screenshots/nextaisle/nextaisle-1.png",
+        alt: "NextAisle product grid with search field and discounted prices",
+      },
     ],
     projectName: "NextAisle - Online store",
     title: "JavaScript Frameworks",
@@ -45,9 +47,10 @@ export const projects: Project[] = [
     thumbnailSrc: "/screenshots/thumbnails/auction-house-screenshot.png",
     thumbnailAlt: "screenshot of the auction house app",
     images: [
-      { src: "placeholder", alt: "placeholder" },
-      { src: "placeholder", alt: "placeholder" },
-      { src: "placeholder", alt: "placeholder" },
+      {
+        src: "/screenshots/gavel/gavel-1.png",
+        alt: "Gavel auction page with product image, time remaining, highest bid and bid button",
+      },
     ],
     projectName: "Gavel - Auction house",
     title: "Semester Project 2",
