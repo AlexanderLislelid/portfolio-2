@@ -6,6 +6,9 @@ export type Project = ProjectCardProps & {
   images: { src: string; alt: string }[];
   liveUrl: string;
   githubUrl: string;
+  year: number;
+  about: string;
+  tools: string[];
 };
 
 export const projects: Project[] = [
@@ -27,6 +30,10 @@ export const projects: Project[] = [
     liveUrl: "https://alexanderlislelid.github.io/CSS-Frameworks-CA/",
     githubUrl:
       "https://github.com/AlexanderLislelid/CSS-Frameworks-CA/tree/css-frameworks",
+    year: 2026,
+    about:
+      "Yap is the front end of a social media app, with a login and register page, a social feed and a user profile. The focus of the assignment was building a responsive interface with Tailwind CSS, with a navbar on desktop and a bottom navigation on mobile.",
+    tools: ["Tailwind CSS", "JavaScript", "Font Awesome", "Prettier"],
   },
   {
     id: 2,
@@ -46,6 +53,19 @@ export const projects: Project[] = [
     slug: "javascript-frameworks",
     liveUrl: "https://jsf-ca.vercel.app/",
     githubUrl: "https://github.com/AlexanderLislelid/jsf-ca",
+    year: 2026,
+    about:
+      "NextAisle is an online store where users can search for products, read reviews, add items to a cart and check out. Products come from the Noroff Online Shop API, the cart is saved between visits, and the checkout and contact forms are validated.",
+    tools: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Zustand",
+      "React Hook Form",
+      "Zod",
+    ],
   },
   {
     id: 3,
@@ -64,5 +84,9 @@ export const projects: Project[] = [
     slug: "semester-project-2",
     liveUrl: "https://alexanderlislelid.github.io/semester-project-2/",
     githubUrl: "https://github.com/AlexanderLislelid/semester-project-2",
+    year: 2026,
+    about:
+      "Gavel is an online auction house where users can create listings and bid on items from other users. It includes search, bid history and a profile page with credit balance, and uses the Noroff Auction API for accounts, listings and bids.",
+    tools: ["JavaScript", "Tailwind CSS", "Vite", "ESLint", "Prettier", "Figma"],
   },
 ];
