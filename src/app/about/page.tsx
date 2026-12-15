@@ -11,7 +11,7 @@ export default function AboutPage() {
     <div className="px-4 sm:px-6 max-w-300 mx-auto">
       <div className="flex flex-col md:flex-row  md:justify-between gap-8 py-8">
         <div className="max-w-100 lg:max-w-130 flex flex-col gap-4">
-          <Overline text="who_am_i" />
+          <Overline text="who_am_i_" />
           <h1 className="text-[clamp(36px,12vw,60px)] font-bold uppercase leading-[0.9] mb-4 lg:text-[72px]">
             From factory floor to{" "}
             <span className="text-primary block whitespace-nowrap">
