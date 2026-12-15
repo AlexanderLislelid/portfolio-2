@@ -13,7 +13,7 @@ export default function ContactCard({
   return (
     <Link
       href={link}
-      className="group flex justify-between p-4 bg-surface border border-border min-w-80"
+      className="group flex justify-between p-4 bg-surface border border-border min-w-80 hover:border-primary/50 transition duration-400"
     >
       <div className="flex flex-col gap-2">
         <p className="text-secondary text-[12px] font-mono">{`// ${tag}`}</p>
