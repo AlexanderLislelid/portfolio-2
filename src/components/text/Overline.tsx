@@ -10,7 +10,7 @@ export default function Overline({ text }: { text: string }) {
       className="font-mono text-sm text-secondary relative w-max
         before:absolute before:inset-0 before:bg-bg before:animate-typewriter
         after:absolute after:inset-0 after:w-[0.125em] after:bg-secondary after:animate-caret
-        motion-reduce:before:hidden motion-reduce:after:hidden"
+        motion-reduce:before:hidden motion-reduce:after:hidden "
     >
       {content}
     </p>

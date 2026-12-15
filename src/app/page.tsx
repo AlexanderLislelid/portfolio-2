@@ -3,15 +3,15 @@ import SecondaryBtn from "@/components/buttons/SecondaryBtn";
 import ContentTitle from "@/components/layout/ContentTitle";
 import ProjectCard from "@/components/cards/ProjectCard";
 import { projects } from "@/data/projects";
+import Overline from "@/components/text/Overline";
 
 export default function Home() {
   return (
     <div className="bg-grid sm:px-12 px-4 min-h-screen">
       <div className="max-w-300 mx-auto">
-        <p
-          aria-hidden="true"
-          className="font-mono text-sm text-secondary py-8"
-        >{`> System.boot("portfolio")_`}</p>
+        <div className="py-8">
+          <Overline text={`System.boot("portfolio")_`} />
+        </div>
         <h1 className="text-[clamp(44px,15vw,88px)] font-bold uppercase leading-[0.9] text">
           alexander
           <span className="text-primary block">lislelid</span>

@@ -1,13 +1,13 @@
 import ContactCard from "@/components/cards/ContactCard";
 import ContactForm from "@/components/forms/ContactForm";
+import Overline from "@/components/text/Overline";
 export default function ContactPage() {
   return (
     <div className="bg-grid px-4 sm:px-6  mx-auto min-h-screen">
       <div className="max-w-300 mx-auto">
-        <p
-          aria-hidden="true"
-          className="font-mono text-sm text-secondary py-8"
-        >{`> open_channel()_`}</p>
+        <div className="py-8">
+          <Overline text={`open_channel()_`} />
+        </div>
         <h1 className="text-[clamp(36px,12vw,60px)] font-bold uppercase leading-[0.9] mb-4 lg:text-[72px]">
           get in
           <span className="text-primary block">touch</span>

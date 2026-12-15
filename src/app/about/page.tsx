@@ -4,15 +4,14 @@ import Image from "next/image";
 import { languages, frameworks, tools } from "@/data/techStack";
 import PrimaryBtn from "@/components/buttons/PrimaryBtn";
 import AvailabilityStatus from "@/components/text/AvailabilityStatus";
+import Overline from "@/components/text/Overline";
 
 export default function AboutPage() {
   return (
     <div className="px-4 sm:px-6 max-w-300 mx-auto">
       <div className="flex flex-col md:flex-row  md:justify-between gap-8 py-8">
         <div className="max-w-100 lg:max-w-130 flex flex-col gap-4">
-          <span aria-hidden="true" className="font-mono text-sm text-secondary">
-            {">"} whoami_
-          </span>
+          <Overline text="who_am_i" />
           <h1 className="text-[clamp(36px,12vw,60px)] font-bold uppercase leading-[0.9] mb-4 lg:text-[72px]">
             From factory floor to{" "}
             <span className="text-primary block whitespace-nowrap">
