@@ -3,7 +3,6 @@ export type Availability = {
   role: string;
   mode: string[];
   location: string[];
-  stack: string[];
   available: string;
 };
 
@@ -12,6 +11,5 @@ export const availability: Availability = {
   role: "frontend_developer",
   mode: ["full-time", "part-time", "contract", "freelance"],
   location: ["on-site", "remote", "hybrid"],
-  stack: ["TypeScript", "React", "Next.js", "Tailwind"],
   available: "January 2027",
 };

@@ -2,7 +2,7 @@ import { availability } from "@/data/availability";
 
 export default function AvailabilityStatus() {
   return (
-    <div className="flex flex-col gap-2 font-mono text-sm">
+    <div className="flex flex-col gap-2 font-mono  bg-surface p-4">
       <p>
         <span className="text-primary">status:</span> {availability.status}
       </p>
@@ -16,10 +16,6 @@ export default function AvailabilityStatus() {
       <p>
         <span className="text-primary">location:</span> [
         {availability.location.join(", ")}]
-      </p>
-      <p>
-        <span className="text-primary">stack:</span> [
-        {availability.stack.join(", ")}]
       </p>
       <p>
         <span className="text-primary">available:</span>{" "}

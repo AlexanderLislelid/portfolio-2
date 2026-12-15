@@ -35,13 +35,6 @@ export default function AboutPage() {
               className="w-full aspect-4/5 object-cover [clip-path:inherit]"
             />
           </div>
-          <div className="font-mono p-2 text-sm flex gap-1.5 items-center">
-            <p>
-              {"> "}status:<span className="text-primary">online</span>
-            </p>
-            <span>•</span>
-            <p>Based in Norway</p>
-          </div>
         </div>
       </div>
       <ContentTitle number={1} title="Career log" size="sm" />
