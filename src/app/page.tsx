@@ -17,10 +17,10 @@ export default function Home() {
           <span className="text-primary block">lislelid</span>
         </h1>
         <p className="mt-6 sm:max-w-125 text-muted">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
-          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
-          minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-          aliquip ex ea commodo consequat.
+          Front-end developer building responsive, accessible websites with
+          React, TypeScript and Tailwind. Thirteen years in quality control and
+          a background in automation taught me to check the details, find the
+          fault and fix it properly. Currently open to junior front-end roles.
         </p>
         <div className="flex gap-4 py-6 mb-22">
           <PrimaryBtn href="/contact">Contact Me</PrimaryBtn>
