@@ -1,4 +1,4 @@
-import FormInput from "@/components/forms/FormInput";
+import ContactForm from "@/components/forms/ContactForm";
 export default function ContactPage() {
   return (
     <div className="bg-grid px-4 sm:px-6 max-w-300 mx-auto">
@@ -15,35 +15,7 @@ export default function ContactPage() {
           Looking for a front-end developer, or just want to talk code? send a
           message and I'll reply within a couple of days.
         </p>
-        <form
-          action=""
-          className="p-4 sm:p-8 bg-surface my-8 flex flex-col gap-4"
-        >
-          <FormInput
-            name="name"
-            label="name"
-            type="text"
-            placeholder="Your name"
-          />
-          <FormInput
-            name="email"
-            label="email"
-            type="email"
-            placeholder="you@example.com"
-          />
-          <FormInput
-            name="subject"
-            label="subject"
-            type="text"
-            placeholder="What's it about?"
-          />
-          <FormInput
-            name="message"
-            label="message"
-            type="textarea"
-            placeholder="Write your message..."
-          />
-        </form>
+        <ContactForm />
       </div>
     </div>
   );
