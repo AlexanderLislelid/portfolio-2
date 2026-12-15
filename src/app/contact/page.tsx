@@ -2,7 +2,7 @@ import ContactCard from "@/components/cards/ContactCard";
 import ContactForm from "@/components/forms/ContactForm";
 export default function ContactPage() {
   return (
-    <div className="bg-grid px-4 sm:px-6 max-w-300 mx-auto">
+    <div className="bg-grid px-4 sm:px-6  mx-auto min-h-screen">
       <div className="max-w-300 mx-auto">
         <p
           aria-hidden="true"
@@ -12,17 +12,22 @@ export default function ContactPage() {
           get in
           <span className="text-primary block">touch</span>
         </h1>
-        <p className="max-w-150">
+        <p className="max-w-150 mt-6 mb-12">
           Looking for a front-end developer, or just want to talk code? send a
           message and I'll reply within a couple of days.
         </p>
-        <div className="flex gap-4 flex-col md:flex-row my-8">
+        <div className="flex gap-8 flex-col md:flex-row my-8">
           <ContactForm />
-          <div>
+          <div className="flex flex-col gap-4">
             <ContactCard
               link="https://www.linkedin.com/in/alexander-lislelid-270a74333/"
-              linkText="linkedin profile page"
+              linkText="LinkedIn profile page"
               tag="linkedin"
+            />
+            <ContactCard
+              link="https://github.com/AlexanderLislelid"
+              linkText="GitHub profile page"
+              tag="github"
             />
           </div>
         </div>

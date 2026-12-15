@@ -6,7 +6,7 @@ import { projects } from "@/data/projects";
 
 export default function Home() {
   return (
-    <div className="bg-grid sm:px-12 px-4">
+    <div className="bg-grid sm:px-12 px-4 min-h-screen">
       <div className="max-w-300 mx-auto">
         <p
           aria-hidden="true"
