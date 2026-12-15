@@ -1,3 +1,4 @@
+import ContactCard from "@/components/cards/ContactCard";
 import ContactForm from "@/components/forms/ContactForm";
 export default function ContactPage() {
   return (
@@ -15,7 +16,16 @@ export default function ContactPage() {
           Looking for a front-end developer, or just want to talk code? send a
           message and I'll reply within a couple of days.
         </p>
-        <ContactForm />
+        <div className="flex gap-4 flex-col md:flex-row my-8">
+          <ContactForm />
+          <div>
+            <ContactCard
+              link="https://www.linkedin.com/in/alexander-lislelid-270a74333/"
+              linkText="linkedin profile page"
+              tag="linkedin"
+            />
+          </div>
+        </div>
       </div>
     </div>
   );

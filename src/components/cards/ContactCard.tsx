@@ -11,14 +11,17 @@ export default function ContactCard({
   linkText: string;
 }) {
   return (
-    <Link href={link} className="group flex justify-between p-4 bg-surface">
+    <Link
+      href={link}
+      className="group flex justify-between p-4 bg-surface border border-border min-w-80"
+    >
       <div className="flex flex-col gap-2">
         <p className="text-secondary text-[12px] font-mono">{`// ${tag}`}</p>
         <p>{linkText}</p>
       </div>
       <MoveUpRight
         size={14}
-        className="group-hover:text-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition duration-300"
+        className="group-hover:text-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition duration-300 self-center "
       />
     </Link>
   );

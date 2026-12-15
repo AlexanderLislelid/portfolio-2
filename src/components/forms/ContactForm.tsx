@@ -24,7 +24,7 @@ export default function ContactForm() {
   return (
     <form
       action={formAction}
-      className="p-4 sm:p-8 bg-surface my-8 flex flex-col gap-4"
+      className="p-4 sm:p-8 bg-surface flex flex-col gap-4 flex-1 border border-border"
     >
       <FormInput name="name" label="name" type="text" placeholder="Your name" />
       <FormInput
