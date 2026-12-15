@@ -38,7 +38,27 @@ h6 {
 
 @utility bg-grid {
   background-image:
-    linear-gradient(to right, --alpha(var(--color-border) / 35%) 1px, transparent 1px),
-    linear-gradient(to bottom, --alpha(var(--color-border) / 35%) 1px, transparent 1px);
-  background-size: 48px 48px;
+    radial-gradient(
+      ellipse 80% 70% at 50% 0%,
+      transparent 30%,
+      var(--color-bg) 100%
+    ),
+    linear-gradient(
+      to right,
+      --alpha(var(--color-border) / 40%) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      --alpha(var(--color-border) / 40%) 1px,
+      transparent 1px
+    );
+  background-size:
+    100% 100%,
+    48px 48px,
+    48px 48px;
+  background-position:
+    center,
+    center top,
+    center top;
 }
