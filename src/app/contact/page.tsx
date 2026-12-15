@@ -14,7 +14,7 @@ export default function ContactPage() {
         </h1>
         <p className="max-w-150 mt-6 mb-12">
           Looking for a front-end developer, or just want to talk code? send a
-          message and I'll reply within a couple of days.
+          message and I&apos;ll reply within a couple of days.
         </p>
         <div className="flex gap-8 flex-col md:flex-row my-8">
           <ContactForm />
