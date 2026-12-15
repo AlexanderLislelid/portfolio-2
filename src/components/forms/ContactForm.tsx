@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useEffect, useState } from "react";
 import { sendMessage, type ContactState } from "@/app/contact/actions";
 import FormInput from "./FormInput";
 
@@ -11,6 +11,15 @@ export default function ContactForm() {
     sendMessage,
     initialState,
   );
+
+  const [hiddenState, setHiddenState] = useState<ContactState | null>(null);
+  const showSent = !!state.success && hiddenState !== state;
+
+  useEffect(() => {
+    if (!state.success) return;
+    const timer = setTimeout(() => setHiddenState(state), 3000);
+    return () => clearTimeout(timer);
+  }, [state]);
 
   return (
     <form
@@ -37,14 +46,17 @@ export default function ContactForm() {
         placeholder="Write your message..."
       />
 
-      <button type="submit" disabled={pending}>
-        {pending ? "Sending..." : "Send message"}
-      </button>
-
       <p aria-live="polite">
         {state.error && <span className="text-secondary">{state.error}</span>}
-        {state.success && <span className="text-primary">Message sent!</span>}
+        {showSent && <span className="text-primary">Message sent!</span>}
       </p>
+      <button
+        type="submit"
+        disabled={pending}
+        className="bg-primary font-mono text-bg px-6 py-3 [clip-path:polygon(0_0,100%_0,100%_65%,90%_100%,0_100%)] self-start text-[15px] transition-colors duration-400 hover:bg-secondary focus-visible:bg-secondary"
+      >
+        {pending ? "sending..." : "send_message()"}
+      </button>
     </form>
   );
 }
