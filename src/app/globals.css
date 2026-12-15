@@ -65,13 +65,15 @@ h6 {
 
 /* Typewriter animation */
 
-@theme {
-  /* --chars = number of characters to type (set inline per element) */
-  --animate-typewriter: typewriter 2s steps(var(--chars, 11)) forwards;
+@theme inline {
+  --animate-typewriter: typewriter calc(var(--chars) * 100ms)
+    steps(var(--chars)) forwards;
   --animate-caret:
-    typewriter 2s steps(var(--chars, 11)) forwards,
-    blink 1s steps(11) 4 2s forwards;
+    typewriter calc(var(--chars) * 100ms) steps(var(--chars)) forwards,
+    blink 1s 4 calc(var(--chars) * 100ms) forwards;
+}
 
+@theme {
   @keyframes typewriter {
     to {
       left: 100%;
