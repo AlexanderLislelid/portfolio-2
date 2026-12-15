@@ -21,7 +21,11 @@ export default function NavBar() {
           <Link
             key={link.name}
             href={link.href}
-            className={isActive ? "text-primary" : "text-body"}
+            className={
+              isActive
+                ? "text-primary font-bold"
+                : "text-body hover:text-secondary"
+            }
           >
             {link.name}
           </Link>
