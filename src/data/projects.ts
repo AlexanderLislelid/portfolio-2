@@ -18,7 +18,7 @@ export const projects: Project[] = [
     thumbnailAlt: "screenshot of the social-media app",
     images: [
       {
-        src: "/screenshots/yap/yap-1.png",
+        src: "/screenshots/yap/yap-1.webp",
         alt: "Yap profile page with bio, follower stats and latest posts",
       },
     ],
@@ -41,7 +41,7 @@ export const projects: Project[] = [
     thumbnailAlt: "screenshot of online-store app",
     images: [
       {
-        src: "/screenshots/nextaisle/nextaisle-1.png",
+        src: "/screenshots/nextaisle/nextaisle-1.webp",
         alt: "NextAisle product grid with search field and discounted prices",
       },
     ],
@@ -73,7 +73,7 @@ export const projects: Project[] = [
     thumbnailAlt: "screenshot of the auction house app",
     images: [
       {
-        src: "/screenshots/gavel/gavel-1.png",
+        src: "/screenshots/gavel/gavel-1.webp",
         alt: "Gavel auction page with product image, time remaining, highest bid and bid button",
       },
     ],

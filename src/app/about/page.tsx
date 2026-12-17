@@ -27,7 +27,7 @@ export default function AboutPage() {
         <div>
           <div className="w-72 lg:w-96 shrink-0 self-start bg-border p-1 [clip-path:polygon(0_0,calc(100%-40px)_0,100%_40px,100%_100%,0_100%)]">
             <Image
-              src="/me-clipped.png"
+              src="/me-clipped.webp"
               alt="Portrait of Alexander"
               width={563}
               height={600}
